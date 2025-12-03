@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "오늘 뭐 먹지?",
+  "version": "1.0",
+  "description": "주변 맛집을 랜덤으로 돌림판으로 선택해주는 확장",
+  "icons": {
+    "16": "icons/icon_16.png",
+    "48": "icons/icon_48.png",
+    "128": "icons/icon_128.png"
+  },
+  "permissions": ["geolocation", "storage", "activeTab"],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon_16.png",
+      "48": "icons/icon_48.png",
+      "128": "icons/icon_128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
